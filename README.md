@@ -61,6 +61,7 @@
 - [SMAC](https://github.com/oxwhirl/smac) - StarCraft II micromanagement challenge.
 - [Melting Pot](https://github.com/google-deepmind/meltingpot) - Test suite for multi-agent generalization in social settings.
 - [Neural MMO](https://github.com/NeuralMMO/environment) - Massively multi-agent MMO-style survival environment.
+- [DECOY](https://github.com/HATS-ICT/decoy) - PettingZoo-compatible CS:GO simulator for strategic multi-agent planning with waypoint-level movement.
 
 ## Hardware-Accelerated
 
